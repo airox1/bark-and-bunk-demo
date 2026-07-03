@@ -29,7 +29,7 @@ export default function Home() {
               <div className={styles.heroText}>
                 <h1 className={styles.heroTitle}>A Second Home<br/>For Your Dog</h1>
                 <p className={styles.heroSubtext}>Jacksonville&apos;s highest standard for boarding and daycare. Impeccably clean, expertly staffed 24/7, and designed from the ground up to protect your dog&apos;s physical and psychological well-being.</p>
-                <button className="btn btn-primary" style={{alignSelf: 'flex-start'}}>Book Daycare Eval</button>
+                <button className="btn btn-primary">Book Daycare Eval</button>
               </div>
               <div className={styles.serviceImageWrapper}>
                 <Image src="/daycare_play.png" alt="Dogs playing on green turf" width={800} height={600} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} priority />

@@ -469,8 +469,8 @@
   .hideOnMobile { display: none; }
   
   /* Hero Section */
-  .heroGrid { grid-template-columns: 1fr; gap: var(--space-8); text-align: left; }
-  .heroText { align-items: flex-start; }
+  .heroGrid { grid-template-columns: 1fr; gap: var(--space-8); text-align: center; }
+  .heroText { align-items: center; }
   .heroTitle { font-size: 2.5rem; }
   .heroBlock { padding: 60px 0; }
   

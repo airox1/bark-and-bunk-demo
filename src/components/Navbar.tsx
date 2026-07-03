@@ -64,19 +64,19 @@ export default function Navbar() {
             </button>
           </div>
         </div>
-      </header>
 
-      {/* Mobile Menu Drawer */}
-      {isMobileMenuOpen && (
-        <div className={styles.mobileDrawer}>
-          <nav className={styles.mobileDrawerNav}>
-            <Link href="#services" onClick={() => setIsMobileMenuOpen(false)}>Play &amp; Stay</Link>
-            <Link href="#facility" onClick={() => setIsMobileMenuOpen(false)}>Our Space</Link>
-            <Link href="#reviews" onClick={() => setIsMobileMenuOpen(false)}>Reviews</Link>
-            <Link href="#contact" className={styles.navCta} onClick={() => setIsMobileMenuOpen(false)}>Book Now</Link>
-          </nav>
-        </div>
-      )}
+        {/* Mobile Menu Drawer */}
+        {isMobileMenuOpen && (
+          <div className={styles.mobileDrawer}>
+            <nav className={styles.mobileDrawerNav}>
+              <Link href="#services" onClick={() => setIsMobileMenuOpen(false)}>Play &amp; Stay</Link>
+              <Link href="#facility" onClick={() => setIsMobileMenuOpen(false)}>Our Space</Link>
+              <Link href="#reviews" onClick={() => setIsMobileMenuOpen(false)}>Reviews</Link>
+              <Link href="#contact" className={styles.navCta} onClick={() => setIsMobileMenuOpen(false)}>Book Now</Link>
+            </nav>
+          </div>
+        )}
+      </header>
     </>
   );
 }

@@ -445,8 +445,8 @@
   .mobileMenuBtn { display: block; }
   .mobileDrawer {
     display: block;
-    position: fixed;
-    top: 73px;
+    position: absolute;
+    top: 100%;
     left: 0; right: 0;
     background-color: var(--color-white);
     padding: var(--space-8);
@@ -491,14 +491,22 @@
   .diffGrid { grid-template-columns: 1fr; }
   .testGrid { grid-template-columns: 1fr; }
   
-  .ctaSectionFull { min-height: auto; padding: var(--space-12) 0; }
+  .ctaSectionFull { min-height: 500px; padding: 100px 0; display: flex; align-items: center; }
   .ctaOverlayFull { background: rgba(26, 43, 60, 0.6); }
   .ctaFloatingCardFull {
     margin: 0 auto;
     padding: var(--space-6) var(--space-4);
     align-items: center;
     text-align: center;
-    max-width: 95%;
+    max-width: 90%;
+  }
+  .ctaFloatingCardFull h2 {
+    font-size: 2.25rem;
+    line-height: 1.1;
+  }
+  .ctaFloatingCardFull p {
+    font-size: 1rem;
+    margin-bottom: var(--space-5);
   }
   
   /* Differentiators & CTA */

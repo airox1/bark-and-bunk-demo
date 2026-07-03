@@ -466,11 +466,12 @@
     font-weight: 500;
     font-size: var(--text-lg);
   }
+  .hideOnMobile { display: none; }
   
   /* Hero Section */
-  .heroGrid { grid-template-columns: 1fr; gap: var(--space-8); text-align: center; }
-  .heroText { align-items: center; }
-  .heroTitle { font-size: 3rem; }
+  .heroGrid { grid-template-columns: 1fr; gap: var(--space-8); text-align: left; }
+  .heroText { align-items: flex-start; }
+  .heroTitle { font-size: 2.5rem; }
   .heroBlock { padding: 60px 0; }
   
   /* Services & Origin */

@@ -20,7 +20,7 @@ export default function Navbar() {
     <>
       <div className={`${styles.utilityBar} ${isScrolled ? styles.hidden : ''}`}>
         <div className={`container ${styles.utilityContent}`}>
-          <span>Jacksonville&apos;s Trusted Dog Resort</span>
+          <span className={styles.hideOnMobile}>Jacksonville&apos;s Trusted Dog Resort</span>
           <div className={styles.utilityLinks}>
             <a href="tel:5551234567">(555) 123-4567</a>
             <span>1234 Dogwood Lane, Jacksonville FL</span>

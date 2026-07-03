@@ -84,17 +84,45 @@
 .mobileMenuBtn { display: none; background: none; border: none; cursor: pointer; color: var(--color-navy); }
 .mobileDrawer { display: none; }
 
-/* Stacked Services Menu */
+/* Services Menu */
 .servicesMenu {
   display: flex;
   flex-direction: column;
 }
 
-/* Hero Block — Daycare only. Isolated. Does NOT cascade to other service blocks. */
+/* Hero Section */
 .heroBlock {
   background-color: var(--color-cream);
   padding: 100px 0;
   border-bottom: 2px solid var(--color-cream-dark);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.heroShape1, .heroShape2 {
+  position: absolute;
+  z-index: -1;
+  opacity: 0.15;
+  transition: transform 1s ease-in-out;
+}
+
+.heroShape1 {
+  width: 900px;
+  height: 900px;
+  fill: var(--color-forest);
+  top: -400px;
+  right: -300px;
+  transform: rotate(-15deg);
+}
+
+.heroShape2 {
+  width: 800px;
+  height: 800px;
+  fill: var(--color-terracotta);
+  bottom: -400px;
+  left: -300px;
+  transform: rotate(45deg);
 }
 .heroGrid {
   display: grid;

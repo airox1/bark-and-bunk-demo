@@ -23,10 +23,10 @@ export default function Footer() {
           
           <div className={styles.footerLinks}>
             <h3>Services</h3>
-            <Link href="#services">Play &amp; Stay</Link>
-            <Link href="#services">Luxury Boarding</Link>
-            <Link href="#services">Grooming</Link>
-            <Link href="#services">Training</Link>
+            <Link href="/services">Play &amp; Stay</Link>
+            <Link href="/services">Luxury Boarding</Link>
+            <Link href="/services">Grooming</Link>
+            <Link href="/services">Training</Link>
           </div>
           
           <div className={styles.footerContact}>

@@ -3,8 +3,6 @@ import Image from 'next/image';
 import styles from './home.module.css';
 
 // Components
-import Navbar from '../components/Navbar';
-import Footer from '@/components/Footer';
 import ParallaxBackground from '@/components/ParallaxBackground';
 import ServiceCard from '../components/ServiceCard';
 import ScrollRevealWrapper from '../components/ScrollRevealWrapper';
@@ -12,8 +10,6 @@ import ScrollRevealWrapper from '../components/ScrollRevealWrapper';
 export default function Home() {
   return (
     <>
-      <Navbar />
-
       <main>
         <section className={styles.servicesMenu}>
           
@@ -181,8 +177,6 @@ export default function Home() {
           </div>
         </ScrollRevealWrapper>
       </main>
-
-      <Footer />
     </>
   );
 }

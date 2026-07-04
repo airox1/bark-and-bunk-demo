@@ -44,10 +44,10 @@ export default function Navbar() {
             
             {/* Desktop Links */}
             <div className={`${styles.navLinks} ${styles.desktopOnly}`}>
-              <Link href="#services">Play &amp; Stay</Link>
-              <Link href="#facility">Our Space</Link>
-              <Link href="#reviews">Reviews</Link>
-              <Link href="#contact" className={styles.navCta}>Book Now</Link>
+              <Link href="/services">Play &amp; Stay</Link>
+              <Link href="/#facility">Our Space</Link>
+              <Link href="/#reviews">Reviews</Link>
+              <Link href="/#contact" className={styles.navCta}>Book Now</Link>
             </div>
 
             {/* Mobile Hamburger Button */}
@@ -69,10 +69,10 @@ export default function Navbar() {
         {isMobileMenuOpen && (
           <div className={styles.mobileDrawer}>
             <nav className={styles.mobileDrawerNav}>
-              <Link href="#services" onClick={() => setIsMobileMenuOpen(false)}>Play &amp; Stay</Link>
-              <Link href="#facility" onClick={() => setIsMobileMenuOpen(false)}>Our Space</Link>
-              <Link href="#reviews" onClick={() => setIsMobileMenuOpen(false)}>Reviews</Link>
-              <Link href="#contact" className={styles.navCta} onClick={() => setIsMobileMenuOpen(false)}>Book Now</Link>
+              <Link href="/services" onClick={() => setIsMobileMenuOpen(false)}>Play &amp; Stay</Link>
+              <Link href="/#facility" onClick={() => setIsMobileMenuOpen(false)}>Our Space</Link>
+              <Link href="/#reviews" onClick={() => setIsMobileMenuOpen(false)}>Reviews</Link>
+              <Link href="/#contact" className={styles.navCta} onClick={() => setIsMobileMenuOpen(false)}>Book Now</Link>
             </nav>
           </div>
         )}

@@ -9,7 +9,8 @@ interface ScrollRevealWrapperProps {
   id?: string;
 }
 
-export default function ScrollRevealWrapper({ children, className = '', as: Component = 'div', id }: ScrollRevealWrapperProps) {
+export default function ScrollRevealWrapper({ children, className = '', as = 'div', id }: ScrollRevealWrapperProps) {
+  const Component: any = as;
   const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -34,8 +35,7 @@ export default function ScrollRevealWrapper({ children, className = '', as: Comp
   }, []);
 
   return (
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    <Component ref={ref as any} className={`reveal ${className}`} id={id}>
+    <Component ref={ref} className={`reveal ${className}`} id={id}>
       {children}
     </Component>
   );

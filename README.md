@@ -1,31 +1,7 @@
-# Bark and Bunk Demo
+# Bark & Bunk
 
-A custom frontend build for Bark & Bunk, a premium dog daycare and boarding facility located in Jacksonville, FL.
+This is a demo website for a fictional dog daycare and boarding facility called Bark & Bunk, located in Jacksonville, FL.
 
-## Overview
-This is a modern web application built with Next.js and React. The goal of this project is to provide a clean, highly accessible, and visually appealing landing page for prospective clients looking for premium dog care.
+The purpose of this project is to serve as a portfolio piece showcasing front-end web design and development. It's built to look and function exactly like a real local business website, giving pet owners a place to check out services, read policies, and request a meet-and-greet to book a stay.
 
-## Tech Stack
-* Next.js (App Router)
-* React 18
-* Pure CSS Modules (no heavy UI frameworks)
-* Native CSS animations and scroll reveal logic
-
-## Getting Started
-
-To run the development server locally, clone the repo and run:
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
-
-## Project Structure
-* `src/app`: Contains the main page layout, globals, and CSS modules.
-* `src/components`: Reusable UI components like the Navbar, Footer, and Service Cards.
-* `public`: Static assets including images and icons.
-
-## Deployment
-This project is optimized for deployment on Vercel. Connect the main branch to a Vercel project to automatically trigger production builds on push.
+Built with Next.js, React, and plain CSS. No heavy CSS frameworks.

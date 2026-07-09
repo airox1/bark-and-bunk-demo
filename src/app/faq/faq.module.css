@@ -1,0 +1,184 @@
+.headerBlock {
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+  padding: 120px 0 80px 0;
+  text-align: center;
+}
+
+.headerTitle {
+  font-size: 3.5rem;
+  color: var(--color-white);
+  margin-bottom: var(--space-4);
+}
+
+.headerSubtitle {
+  font-size: var(--text-lg);
+  color: rgba(250, 248, 245, 0.8);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  color: var(--color-navy);
+  text-align: center;
+  margin-bottom: var(--space-12);
+}
+
+/* Timeline Layout for Intake Policies */
+.timelineSection {
+  padding: var(--space-16) 0;
+  background-color: var(--color-cream);
+}
+
+.timelineGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timelineGrid::before {
+  content: '';
+  position: absolute;
+  left: 32px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: rgba(30, 41, 59, 0.1);
+}
+
+.timelineItem {
+  display: flex;
+  gap: var(--space-8);
+  position: relative;
+  z-index: 1;
+}
+
+.timelineNumber {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  background-color: var(--color-terracotta);
+  color: var(--color-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  box-shadow: 0 0 0 12px var(--color-cream); /* Creates the gap in the line */
+}
+
+.timelineContent {
+  padding-top: 14px; /* Align with center of number */
+}
+
+.timelineContent h3 {
+  font-size: 1.8rem;
+  color: var(--color-navy);
+  margin-bottom: var(--space-4);
+}
+
+.timelineContent p {
+  font-size: var(--text-lg);
+  color: rgba(30, 41, 59, 0.8);
+  line-height: 1.6;
+}
+
+.timelineContent ul {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-4) 0 0 0;
+}
+
+.timelineContent li {
+  font-size: 1.1rem;
+  color: rgba(30, 41, 59, 0.8);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.timelineContent li::before {
+  content: '✓';
+  color: var(--color-terracotta);
+  font-weight: bold;
+}
+
+/* Accordion Section */
+.faqSection {
+  background-color: var(--color-white);
+  padding: var(--space-16) 0;
+}
+
+.accordionContainer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.accordionItem {
+  border-bottom: 1px solid rgba(30, 41, 59, 0.1);
+}
+
+.accordionHeader {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: var(--space-6) 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-family: inherit;
+  transition: color 0.2s ease;
+}
+
+.accordionHeader:hover, .accordionHeader.active {
+  color: var(--color-terracotta);
+}
+
+.accordionIcon {
+  color: var(--color-terracotta);
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.accordionIcon.open {
+  transform: rotate(180deg);
+}
+
+.accordionContent {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-in-out, padding 0.4s ease;
+}
+
+.accordionContent.open {
+  max-height: 500px;
+  padding-bottom: var(--space-6);
+}
+
+.accordionText {
+  color: rgba(30, 41, 59, 0.8);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .headerBlock { padding: 80px 0; }
+  .headerTitle { font-size: 2.8rem; }
+  .timelineGrid::before { left: 24px; }
+  .timelineItem { flex-direction: column; gap: var(--space-4); }
+  .timelineNumber { width: 48px; height: 48px; font-size: 1.2rem; box-shadow: 0 0 0 8px var(--color-cream); }
+  .timelineContent { padding-top: 0; padding-left: 64px; margin-top: -32px; }
+}

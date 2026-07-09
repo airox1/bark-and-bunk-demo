@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import styles from '../app/home.module.css';
 
 interface ServiceCardProps {
@@ -9,6 +10,7 @@ interface ServiceCardProps {
   titleColorClass?: string;
   description: string;
   buttonText: string;
+  buttonHref: string;
   buttonClass?: string;
   imageSrc: string;
   imageAlt: string;
@@ -22,6 +24,7 @@ export default function ServiceCard({
   titleColorClass = '',
   description,
   buttonText,
+  buttonHref,
   buttonClass = 'btn-secondary',
   imageSrc,
   imageAlt,
@@ -33,7 +36,7 @@ export default function ServiceCard({
         <div className={styles.serviceText}>
           <h2 className={`${styles.serviceTitle} ${titleColorClass}`}>{title}</h2>
           <p>{description}</p>
-          <button className={`btn ${buttonClass}`}>{buttonText}</button>
+          <Link href={buttonHref} className={`btn ${buttonClass}`}>{buttonText}</Link>
         </div>
         <div className={styles.serviceImageWrapper}>
           <Image 

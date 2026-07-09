@@ -26,7 +26,8 @@ export default function Footer() {
             <Link href="/services">Play &amp; Stay</Link>
             <Link href="/services">Luxury Boarding</Link>
             <Link href="/services">Grooming</Link>
-            <Link href="/services">Training</Link>
+            <Link href="/facility">Facility &amp; Safety</Link>
+            <Link href="/faq">Policies &amp; FAQ</Link>
           </div>
           
           <div className={styles.footerContact}>

@@ -4,6 +4,7 @@ import "./globals.css";
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
 const outfit = Outfit({
   variable: "--font-outfit",
   subsets: ["latin"],
@@ -21,7 +22,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${outfit.variable}`}>
+      <head>
+        <noscript>
+          <style>{`
+            .reveal {
+              opacity: 1 !important;
+              transform: none !important;
+              transition: none !important;
+            }
+          `}</style>
+        </noscript>
+      </head>
       <body>
+        <ScrollToTop />
         <Navbar />
         {children}
         <Footer />

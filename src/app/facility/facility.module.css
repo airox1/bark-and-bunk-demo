@@ -1,0 +1,252 @@
+/* src/app/facility/facility.module.css */
+
+.main {
+  width: 100%;
+}
+
+/* Hero Section */
+.headerBlock {
+  position: relative;
+  padding: 120px 0 80px 0;
+  overflow: hidden;
+  text-align: center;
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+}
+
+.headerTitle {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--color-cream);
+  margin-bottom: var(--space-6);
+  position: relative;
+  z-index: 10;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.headerSubtext {
+  font-size: var(--text-xl);
+  color: rgba(250, 248, 245, 0.8);
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+}
+
+.heroShape {
+  position: absolute;
+  top: -30%;
+  left: -5%;
+  width: 500px;
+  height: 500px;
+  fill: var(--color-forest);
+  opacity: 0.3;
+  z-index: 1;
+}
+
+/* Core Layouts */
+.sectionBlock {
+  padding: var(--space-16) 0;
+  background-color: var(--color-cream);
+}
+
+.sectionBlockDark {
+  padding: var(--space-16) 0;
+  background-color: var(--color-navy);
+}
+
+.sectionBlockAlt {
+  padding: var(--space-16) 0;
+  background-color: var(--color-white);
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--color-navy);
+  margin-bottom: var(--space-12);
+  letter-spacing: -0.02em;
+}
+
+.sectionTitleDark {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--color-cream);
+  margin-bottom: var(--space-12);
+  letter-spacing: -0.02em;
+}
+
+/* Visual Tour Grid */
+.tourGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-8);
+  align-items: center;
+  margin-bottom: var(--space-12);
+}
+
+.tourGrid.reverse .tourText {
+  order: 1;
+}
+
+.tourGrid.reverse .tourImageWrapper {
+  order: 2;
+}
+
+.tourImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  border-radius: var(--radius-organic-2);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.tourImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tourText {
+  padding: var(--space-6);
+}
+
+.tourHeading {
+  font-size: var(--text-2xl);
+  color: var(--color-forest);
+  margin-bottom: var(--space-4);
+  font-weight: 700;
+}
+
+.tourDesc {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Protocol Grid - Uniform Layout */
+.protocolGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 1fr;
+  gap: var(--space-8);
+  margin-top: var(--space-8);
+}
+
+.protocolCard {
+  background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
+  padding: var(--space-8);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 2px 0 rgba(255,255,255,0.05), 0 12px 32px rgba(0,0,0,0.2);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  height: 100%;
+}
+
+.protocolCard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.protocolIcon {
+  position: absolute;
+  top: var(--space-6);
+  right: var(--space-6);
+  color: var(--color-cream);
+  background-color: var(--color-terracotta);
+  padding: 12px;
+  border-radius: 50%;
+  width: 64px;
+  height: 64px;
+  box-shadow: 0 4px 12px rgba(183, 83, 59, 0.4);
+}
+
+.protocolHeading {
+  font-size: var(--text-2xl);
+  color: var(--color-white);
+  margin-bottom: var(--space-4);
+  font-weight: 700;
+  padding-right: 80px; /* Leave space for floating icon */
+  min-height: 70px; /* Forces uniform height for subtext alignment */
+}
+
+.protocolDesc {
+  color: rgba(250, 248, 245, 0.7);
+  font-size: var(--text-lg);
+  line-height: 1.6;
+}
+
+.ratioHighlight {
+  display: inline-block;
+  background-color: var(--color-terracotta);
+  color: var(--color-white);
+  font-weight: 800;
+  font-size: 1.2rem;
+  padding: 4px 16px;
+  border-radius: var(--radius-pill);
+  margin-bottom: var(--space-4);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Emergency Box */
+.emergencyBox {
+  background-color: #e5e7eb; /* Neutral light grey */
+  color: var(--color-navy);
+  padding: var(--space-12);
+  border-radius: var(--radius-lg); /* Regular container */
+  text-align: center;
+  max-width: 900px;
+  margin: var(--space-12) auto 0 auto;
+  box-shadow: var(--shadow-md);
+}
+
+.emergencyBox h3 {
+  color: var(--color-navy);
+  font-size: 2rem;
+  margin-bottom: var(--space-4);
+}
+
+.emergencyBox p {
+  font-size: var(--text-lg);
+  color: rgba(30, 41, 59, 0.8); /* Slate 800ish for readability */
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.emergencyPolicy {
+  max-width: 800px;
+  margin: var(--space-8) auto 0 auto;
+  padding-top: var(--space-6);
+  border-top: 1px solid rgba(30, 41, 59, 0.1);
+  font-weight: 700;
+  color: var(--color-terracotta);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .headerBlock { padding: 80px 0; }
+  .headerTitle { font-size: 2.8rem; }
+  .tourGrid, .tourGrid.reverse { grid-template-columns: 1fr; }
+  .tourGrid.reverse .tourText,
+  .tourGrid.reverse .tourImageWrapper {
+    order: unset;
+  }
+  .tourImageWrapper { height: 300px; border-radius: var(--radius-lg); }
+  .tourText { padding: var(--space-4) 0; text-align: center; }
+  .protocolGrid { grid-template-columns: 1fr; grid-auto-rows: auto; }
+  .emergencyBox { padding: var(--space-8); border-radius: var(--radius-lg); }
+}

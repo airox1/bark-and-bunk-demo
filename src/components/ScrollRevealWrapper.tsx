@@ -5,12 +5,12 @@ import React, { useEffect, useRef } from 'react';
 interface ScrollRevealWrapperProps {
   children: React.ReactNode;
   className?: string;
-  as?: keyof React.JSX.IntrinsicElements;
+  as?: 'div' | 'section' | 'article' | 'main' | 'header' | 'footer';
   id?: string;
 }
 
 export default function ScrollRevealWrapper({ children, className = '', as = 'div', id }: ScrollRevealWrapperProps) {
-  const Component: any = as;
+  const Component = as as unknown as React.ComponentType<{ ref: React.Ref<HTMLElement> } & React.HTMLAttributes<HTMLElement>>;
   const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
